@@ -20,8 +20,8 @@ Arquivo Markdown (Wiki) por grupo contendo as informações sobre a Sprint 1.
 Na Sprint 1 do nosso projeto, distribuímos responsabilidades específicas entre os membros da equipe para garantir uma execução eficiente e organizada. Ivanov, Fernando e Letícia foram designados para elaborar as especificações dos testes de aceitação utilizando a abordagem Behavior-Driven Development (BDD). Ivanov assumiu o papel de administrador de tarefas, coordenando a distribuição de atividades. Aluízio e Dyesi foram encarregados da criação de um arquivo Markdown (Wiki) do grupo, consolidando informações cruciais relacionadas à Sprint 1. Sendo assim o Aluízio encarregado pelo Pull Request.
 
 ## Quais funcionalidades serão desenvolvidas? Quais serão as regras de negócio para cada funcionalidade?
-Classificar experimentos com uma tag.
 Criar um experimento com base em planos locais.
+Classificar experimentos com uma tag.
 
 ## Qual a política de branching utilizada pelo grupo?
 Para cada issue será criada uma branch e, ao fim do desenvolvimento da issue, será feito o merge entre a respectiva branch e a master.
