@@ -21,10 +21,6 @@ Product Owner: Dyesi Fernanda Montagner de Sousa
 Quem ficou responsável por cada funcionalidade?
 Nesta sprint, os membros da equipe colaboraram de maneira unificada, unindo esforços para alcançar os objetivos estabelecidos. Por meio da ferramenta Discord todo o trabalho foi feito em sessões com pelo menos dois membros da equipe para cada função. As issues 4 e 5 foram desenvolvidas e as atividades principais nessa sprint foram, refatorações dos componentes em React, as controllers em Ruby e melhorias nos testes BDD unitários.
 
-Quais funcionalidades serão desenvolvidas? Quais serão as regras de negócio para cada funcionalidade?
-Criar um experimento com base em planos locais.
-Classificar experimentos com uma tag.
-
 ## O foco nessa sprint é refatoração e documentação do código.
 
 ### SETUP
